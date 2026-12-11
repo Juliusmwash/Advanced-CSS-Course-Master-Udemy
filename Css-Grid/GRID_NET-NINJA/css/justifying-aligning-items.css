@@ -1,0 +1,34 @@
+#content-4 {
+    display: none; /*grid;*/
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(150px, auto);
+    gap: 10px;
+    max-width: 960px;
+    margin: 0 auto;
+
+    /* align-items: start;
+    justify-items: stretch; */
+}
+
+#content-4 div{
+    background: #3bbced;
+    padding: 30px;
+}
+#content-4 div:nth-child(even){
+    background: #777;
+}
+
+#content-4 .one {
+    justify-self: end;
+    align-self: end;
+}
+
+#content-4 .two {
+    align-self: center;
+    justify-self: center;
+}
+
+#content-4 .three {
+     align-self: start;
+     justify-self: start;
+}

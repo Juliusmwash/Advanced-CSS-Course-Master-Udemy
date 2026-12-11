@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #fff;
+    background-color: #070707;
+    padding: 3rem 4rem 0;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 500;
+    margin-block-end: 1rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    /* grid-template-columns: repeat(auto-fill, 100px); */
+    grid-auto-rows: 100px;
+    gap: 0.25rem;
+    border: 3px dashed hsl(0, 0%, 70%);
+    min-block-size: 60vh;
+
+    /* ALIGNING GRID TRACKS */
+
+    /* justify-content: center;
+    align-content: center; */
+    place-content: center;
+
+
+
+    /* ALIGNING GRID ITEMS */
+
+    /* justify-items: center;
+    align-items: center; */
+    place-items: stretch;
+
+}
+
+.grid-item {
+    display: flex;
+    justify-content: start;
+    align-items: end;
+    padding: 0.5rem 1.25rem;
+    font-size: 1.5rem;
+    color: #070707;
+    background-color: #bcadff;
+    outline: 1px dotted currentColor;
+    outline-offset: -10px;
+}
+
+.grid-item:nth-child(1) {
+    background-color: rgb(80, 231, 80);
+    /* justify-self: start;
+    align-self: stretch; */
+    place-self: stretch start;
+}
+
+.grid-item:nth-child(2) {
+    background-color: rgb(253, 71, 117);
+    /* justify-self: stretch;
+    align-self: start; */
+    place-self: start stretch;
+}
+
+.grid-item:nth-child(3) {
+    background-color: rgb(253, 223, 71);
+    /* justify-self: end;
+    align-self: stretch; */
+    place-self: stretch end;
+}
+
+.grid-item:nth-child(4) {
+    background-color: rgb(253, 123, 71);
+    /* justify-self: stretch;
+    align-self: end; */
+    place-self: end stretch;
+}
+
+.grid-item:nth-child(5) {
+    background-color: rgb(71, 253, 253);
+    /* justify-self: stretch;
+    align-self: stretch; */
+    place-self: stretch stretch;
+}
+
+.grid-item:nth-child(6) {
+    background-color: rgb(195, 71, 253);
+    /* justify-self: center;
+    align-self: end; */
+    place-self: end center;
+}
+
+.grid-item:nth-child(7) {
+    background-color: rgb(74, 71, 253);
+    /* justify-self: end;
+    align-self: start; */
+    place-self: start end;
+}
+
+.grid-item:nth-child(8) {
+    background-color: rgb(238, 88, 170);
+    /* justify-self: center;
+    align-self: center; */
+    place-self: center center;
+}

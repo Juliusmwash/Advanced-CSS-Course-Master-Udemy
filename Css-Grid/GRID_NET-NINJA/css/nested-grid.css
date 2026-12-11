@@ -1,0 +1,30 @@
+#content-3 {
+    display: none; /*grid;*/
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+#content-3 div{
+    background: #3bbced;
+    padding: 30px;
+}
+#content-3 div:nth-child(even){
+    background: #777;
+}
+
+#content-3 .nested {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+
+    /* grid-column: 1 / 4; */
+    grid-column: span 3;
+}
+
+#content-3 .nested p {
+    border: 1px solid #fff;
+    padding: 20px;
+    margin: 0;
+}

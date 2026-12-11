@@ -1,0 +1,40 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #f7f7f7;
+}
+
+.parent-grid {
+    margin: 20px;
+    background-color: #fff;
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    grid-template-rows: repeat(3, 400px);
+    justify-content: center;
+    gap: 5px;
+    /* box-shadow: 3px 3px 3px rgba(0,0,0,.2); */
+}
+
+.child {
+    background-color: #7457e6;
+    color: #fff;
+    padding: 1rem;
+    border-radius: 3px;
+}
+
+.child-1 {
+    grid-area: 1/1/1/1;
+    background-color: rgb(127, 129, 19);
+}
+
+.child-2 {
+    grid-area: span 2/span 2;
+    background-color: pink;
+    /* place-self: end stretch; */
+
+    text-align: center;
+}
