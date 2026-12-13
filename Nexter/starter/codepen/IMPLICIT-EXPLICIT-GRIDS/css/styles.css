@@ -15,9 +15,14 @@
     gap: 1.8rem;
 
     grid-auto-rows: 100px;
+    
 
     /* grid-auto-flow: column;
     grid-auto-columns: .5fr; */
+
+    /* justify-items: center;
+    align-items: center; */
+    place-items: center;
 }
 
 .item {
@@ -31,9 +36,15 @@
 .item--4 {
     background-color: crimson;
     grid-row: 2 / span 3;
+
+    /* justify-self: start;
+    align-self: start; */
+    place-self: start;
 }
 
 .item--7 {
     background-color: palevioletred;
     grid-column: 1 / -1;
+
+    /* justify-self: stretch; */
 }
