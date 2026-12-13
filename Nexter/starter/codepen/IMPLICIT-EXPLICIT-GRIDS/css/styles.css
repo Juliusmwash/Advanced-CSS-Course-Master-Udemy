@@ -14,10 +14,10 @@
     grid-template-columns: repeat(2, 1fr);
     gap: 1.8rem;
 
-    grid-auto-rows: 150px;
+    grid-auto-rows: 100px;
 
-    grid-auto-flow: column;
-    grid-auto-columns: .5fr;
+    /* grid-auto-flow: column;
+    grid-auto-columns: .5fr; */
 }
 
 .item {
@@ -26,4 +26,14 @@
     font-family: sans-serif;
     font-size: 1.8rem;
     background-color: orangered;
+}
+
+.item--4 {
+    background-color: crimson;
+    grid-row: 2 / span 3;
+}
+
+.item--7 {
+    background-color: palevioletred;
+    grid-column: 1 / -1;
 }
