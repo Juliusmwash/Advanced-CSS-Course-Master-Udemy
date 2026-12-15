@@ -14,15 +14,20 @@
     grid-template-columns: repeat(2, 1fr);
     gap: 1.8rem;
 
+    grid-auto-flow: row dense;
     grid-auto-rows: 100px;
-    
+    grid-auto-columns: .5fr;
 
-    /* grid-auto-flow: column;
-    grid-auto-columns: .5fr; */
+    /* Align grid items to grid areas */
+    place-items: stretch; /* Shorthand for justify-items:center and align-items:center */
 
-    /* justify-items: center;
-    align-items: center; */
-    place-items: center;
+    /* Align grid tracks to grid container */
+    height: 100vh;
+    grid-template-rows: repeat(2, 100px);
+    grid-template-columns: repeat(2, 200px);
+    justify-content: start; /* start, center, end, space-between, space-around, space-evenly */
+    align-content: start; /* start, center, end, space-between, space-around, space-evenly */
+    place-content: start; /* start, center, end, space-between, space-around, space-evenly */
 }
 
 .item {
@@ -36,6 +41,15 @@
 .item--4 {
     background-color: crimson;
     grid-row: 2 / span 3;
+
+    /* justify-self: start;
+    align-self: start; */
+    place-self: start;
+}
+
+.item--6 {
+    background-color: lightcoral;
+    grid-row: 2 / span 2;
 
     /* justify-self: start;
     align-self: start; */
