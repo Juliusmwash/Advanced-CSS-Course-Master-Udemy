@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+
+html {
+    box-sizing: border-box;
+    --blue-linear-gradient: linear-gradient(rgba(0, 42, 108, .8), rgba(0, 42, 108, .8));
+    --green-linear-gradient: linear-gradient(rgba(1, 88, 51, .8), rgba(1, 88, 51, .8));
+    --mixed-linear-gradient: linear-gradient(rgba(137, 12, 48, 0.7), rgba(255, 165, 0, 0.7));
+    --bg-image: url(../img/analysis-5.jpg);
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    height: 100vh;
+    background-color: #777;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 300px;
+    aspect-ratio: 16/9;
+
+    background-image: var(--blue-linear-gradient),
+        var(--bg-image);
+
+    background-size: cover, cover;
+    background-position: center, center;
+
+    color: #fff;
+    font-size: .8rem;
+    text-align: center;
+    border-radius: 5px;
+    overflow: hidden;
+    /* padding: 10px; */
+
+    display: grid;
+    grid-template-columns: 25% calc(75% - 1rem);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 3px 1rem;
+}
+
+.card figure {
+    width: 100%;
+    grid-area: 1/1/-1/2;
+    /* align-self: start; */
+    margin-top: 2rem;
+}
+
+.card figure img {
+    width: 100%;
+}
+
+.sales {
+    grid-area: span 4;
+
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
+
+.sales--label {
+    font-weight: 400;
+}
+
+.sales--amount {
+    font-weight: 900;
+    font-size: 1.9rem;
+}
+
+.sales--percent {
+    color: #26D287;
+}
+
+.sales--percent span {
+    font-weight: 500;
+}
+.sales--percent .up-arrow {
+    font-weight: 900;
+}
+
+.card-orange {
+    background-image: var(--green-linear-gradient),
+        var(--bg-image);
+}
+
+.card-orange .sales--percent .percent {
+    color: #fff;
+}
+
+.card:not(:last-child) {
+    margin-right: 5px;
+}
