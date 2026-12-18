@@ -10,6 +10,11 @@ html {
   box-sizing: border-box;
   font-size: 62.5%;
 }
+@media only screen and (max-width: 75em) {
+  html {
+    font-size: 50%;
+  }
+}
 
 body {
   font-family: "Nunito", sans-serif;
@@ -23,9 +28,20 @@ body {
   grid-template-rows: 80vh min-content 40vw repeat(3, min-content);
   grid-template-columns: [sidebar-start] 8rem [sidebar-end full-start] minmax(6rem, 1fr) [center-start] repeat(8, [col-start] minmax(min-content, 14rem) [col-end]) [center-end] minmax(6rem, 1fr) [full-end];
 }
-.container > * {
-  padding: 40px;
-  font-size: 3rem;
+
+.heading-4, .heading-3, .heading-2, .heading-1 {
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 400;
+}
+
+.heading-4 {
+  font-size: 1.9rem;
+}
+.heading-4--light {
+  color: #f9f7f6;
+}
+.heading-4--dark {
+  color: #54483A;
 }
 
 .sidebar {
@@ -45,8 +61,69 @@ body {
 }
 
 .features {
-  background-color: #aaa;
   grid-column: center-start/center-end;
+  margin: 15rem 0;
+  display: grid;
+  grid-template-columns: repeat(3, min-content 1fr);
+  grid-template-rows: repeat(8, min-content);
+  row-gap: 1.5rem;
+  column-gap: 2.5rem;
+}
+@media only screen and (max-width: 600px) {
+  .features {
+    grid-template-columns: min-content 1fr;
+  }
+}
+@media only screen and (min-width: 601px) and (max-width: 1000px) {
+  .features {
+    grid-template-columns: repeat(2, min-content 1fr);
+  }
+}
+@media only screen and (min-width: 1001px) {
+  .features {
+    grid-template-columns: repeat(3, min-content 1fr);
+  }
+}
+
+.feature {
+  display: grid;
+  grid-column: span 2;
+  grid-row: span 4;
+  grid-template-columns: subgrid;
+  grid-template-rows: subgrid;
+  align-items: start;
+}
+.feature:nth-child(-n+1) .feature__text {
+  padding-bottom: 4.5rem;
+}
+.feature__icon {
+  grid-row: 1/5;
+  fill: #c69963;
+  width: 4.5rem;
+  height: 4.5rem;
+  transform: translateY(-1rem);
+}
+.feature [class^=heading-] {
+  grid-row: 1/1;
+}
+.feature__text {
+  grid-row: 2/-1;
+  font-size: 1.7rem;
+}
+@media only screen and (max-width: 600px) {
+  .feature:not(:nth-last-child(-n+1)) .feature__text {
+    padding-bottom: 4.5rem;
+  }
+}
+@media only screen and (min-width: 601px) and (max-width: 1000px) {
+  .feature:not(:nth-last-child(-n+2)) .feature__text {
+    padding-bottom: 4.5rem;
+  }
+}
+@media only screen and (min-width: 1001px) {
+  .feature:not(:nth-last-child(-n+3)) .feature__text {
+    padding-bottom: 4.5rem;
+  }
 }
 
 .story__pictures {
