@@ -3,4 +3,57 @@
 .header {
     background-color: v.$color-grey-dark-1;
     grid-column: full-start / col-end 6;
+
+    background-image: linear-gradient(rgba(v.$color-secondary, .93), rgba(v.$color-secondary, .93)),
+        url(../img/hero.jpeg);
+    background-size: cover;
+    background-position: center;
+    padding: 8rem;
+    padding-top: 4rem;
+
+    display: grid;
+    grid-template-rows: 1fr min-content minmax(min-content, 6rem) 1fr;
+    grid-template-columns: minmax(min-content, max-content);
+    justify-content: center;
+    row-gap: 1.5rem;
+
+    &__logo {
+        height: 3rem;
+        justify-self: center;
+    }
+
+    &__btn {
+        align-self: start;
+        justify-self: start;
+    }
+
+    &__seenon-text {
+        font-size: 1.6rem;
+        color: v.$color-grey-light-2;
+
+        display: grid;
+        grid-template-columns: 1fr max-content 1fr;
+        column-gap: 1.5rem;
+        align-items: center;
+
+        &::before,
+        &::after {
+            content: "";
+            height: 1px;
+            display: block;
+            background-color: currentColor;
+        }
+    }
+
+    &__seenon-logos {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        column-gap: 3rem;
+        justify-items: center;
+
+        img {
+            height: 2.5rem;
+            filter: brightness(70%);
+        }
+    }
 }
