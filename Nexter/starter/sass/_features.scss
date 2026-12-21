@@ -43,13 +43,15 @@
 
     margin: 15rem 0;
 
-    display: grid;
-    // grid-template-columns: min-content 1fr min-content 1fr min-content 1fr;
-    grid-template-columns: repeat(3, min-content 1fr);
-    grid-template-rows: repeat(8, min-content);
-    row-gap: 1.5rem;
-    column-gap: 2.5rem;
-
+    @supports(display: grid) {
+        display: grid;
+        // grid-template-columns: min-content 1fr min-content 1fr min-content 1fr;
+        grid-template-columns: repeat(3, min-content 1fr);
+        grid-template-rows: repeat(8, min-content);
+        row-gap: 1.5rem;
+        column-gap: 2.5rem;
+    }
+    
     @media only screen and (min-width: v.$bp-large) {
         grid-template-columns: repeat(3, min-content 1fr);
     }
@@ -73,6 +75,15 @@
 }
 
 .feature {
+    float: left; // Always igonred by grid
+    width: 33.333333%;
+    margin-bottom: 6rem;
+
+    @supports(display: grid) {
+        width: auto;
+        margin-bottom: 0;
+    }
+
     display: grid;
     grid-column: span 2;
     grid-row: span 4;

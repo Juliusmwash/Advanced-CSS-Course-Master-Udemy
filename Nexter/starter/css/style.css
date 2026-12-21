@@ -248,11 +248,15 @@ body {
 .features {
   grid-column: center-start/center-end;
   margin: 15rem 0;
-  display: grid;
-  grid-template-columns: repeat(3, min-content 1fr);
-  grid-template-rows: repeat(8, min-content);
-  row-gap: 1.5rem;
-  column-gap: 2.5rem;
+}
+@supports (display: grid) {
+  .features {
+    display: grid;
+    grid-template-columns: repeat(3, min-content 1fr);
+    grid-template-rows: repeat(8, min-content);
+    row-gap: 1.5rem;
+    column-gap: 2.5rem;
+  }
 }
 @media only screen and (min-width: 62.5em) {
   .features {
@@ -271,6 +275,17 @@ body {
   }
 }
 
+.feature {
+  float: left;
+  width: 33.333333%;
+  margin-bottom: 6rem;
+}
+@supports (display: grid) {
+  .feature {
+    width: auto;
+    margin-bottom: 0;
+  }
+}
 .feature {
   display: grid;
   grid-column: span 2;
