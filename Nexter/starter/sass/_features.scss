@@ -50,17 +50,26 @@
     row-gap: 1.5rem;
     column-gap: 2.5rem;
 
-    @media only screen and (max-width: 600px) {
+    @media only screen and (min-width: v.$bp-large) {
+        grid-template-columns: repeat(3, min-content 1fr);
+    }
+
+    @media only screen and (max-width: v.$bp-large) {
+        grid-template-columns: repeat(2, min-content 1fr);
+        margin: 8rem;
+    }
+
+    @media only screen and (max-width: v.$bp-small) {
         grid-template-columns: min-content 1fr;
     }
 
-    @media only screen and (min-width: 601px) and (max-width: 1000px) {
-        grid-template-columns: repeat(2, min-content 1fr);
-    }
+    // @media only screen and (min-width: 601px) and (max-width: 1000px) {
+    //     grid-template-columns: repeat(2, min-content 1fr);
+    // }
 
-    @media only screen and (min-width: 1001px) {
-        grid-template-columns: repeat(3, min-content 1fr);
-    }
+    // @media only screen and (min-width: 1001px) {
+    //     grid-template-columns: repeat(3, min-content 1fr);
+    // }
 }
 
 .feature {

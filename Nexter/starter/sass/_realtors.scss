@@ -15,6 +15,14 @@
         grid-template-columns: min-content max-content;
         gap: 5vh 2rem;
         align-items: center;
+
+        @media only screen and (max-width: v.$bp-medium) {
+            grid-auto-flow: column;
+        }
+
+        @media only screen and (max-width: v.$bp-small) {
+            grid-auto-flow: row;
+        }
     }
 
     &__img {
@@ -27,5 +35,9 @@
         text-transform: uppercase;
         color: v.$color-grey-light-2;
         margin-top: -3px;
+    }
+
+    @media only screen and (max-width: v.$bp-medium) {
+        grid-column: full-start / full-end;
     }
 }

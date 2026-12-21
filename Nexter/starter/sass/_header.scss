@@ -50,10 +50,20 @@
         grid-template-columns: repeat(4, 1fr);
         column-gap: 3rem;
         justify-items: center;
+        align-items: center;
 
         img {
-            height: 2.5rem;
+            max-height: 2.5rem;
+            max-width: 100%;
             filter: brightness(70%);
         }
+    }
+
+    @media only screen and (max-width: v.$bp-medium) {
+        grid-column: full-start / full-end;
+    }
+
+    @media only screen and (max-width: v.$bp-medium) {
+        padding: 5rem;
     }
 }
